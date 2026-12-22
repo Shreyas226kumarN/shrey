@@ -3,7 +3,7 @@ pipeline {
   stages {
     stage ('Run Python') {
       steps {
-        bat '"C:\Users\WELCOME\AppData\Local\Microsoft\WindowsApps\python.exe" app.py'
+        bat '"C:\Users\WELCOME\anaconda3\python.exe" app.py'
       }
     }
   }
